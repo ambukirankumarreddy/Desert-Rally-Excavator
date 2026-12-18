@@ -1,0 +1,12 @@
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/Builds/
+/Captures/
+/RestorePoints/
+/Prep/
+*.csproj
+*.sln
+.vs/
